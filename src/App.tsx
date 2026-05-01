@@ -92,7 +92,7 @@ export default function App() {
 }
 
 function Navbar() {
-  const whatsappUrl = "https://wa.me/8801878711347";
+  const whatsappUrl = "https://wa.me/8801616478310";
   return (
     <nav className="fixed top-0 w-full z-40 px-6 py-4 flex justify-between items-center glass border-b-0">
       <div className="text-2xl font-bold tracking-tighter bg-gradient-to-r from-accent-cyan to-accent-purple bg-clip-text text-transparent">
@@ -111,14 +111,14 @@ function Navbar() {
         rel="noreferrer"
         className="px-6 py-2 rounded-full bg-accent-cyan text-navy-dark font-bold text-sm hover:opacity-90 transition-all shadow-lg shadow-accent-cyan/10"
       >
-        Hire Me
+        Hire Me 
       </a>
     </nav>
   );
 }
 
 function HeroSection() {
-  const whatsappUrl = "https://wa.me/8801878711347";
+  const whatsappUrl = "https://wa.me/8801616478310";
   return (
     <section className="min-h-screen flex flex-col justify-center items-center px-6 pt-20 relative overflow-hidden">
       <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
@@ -291,7 +291,7 @@ function AboutSection() {
               </div>
             </div>
             <a 
-              href="https://wa.me/8801878711347?text=Hi%20Shohidul,%20I'd%20like%20to%20request%20your%20resume." 
+              href="https://wa.me/8801616478310?text=Hi%20Shohidul,%20I'd%20like%20to%20request%20your%20resume." 
               target="_blank"
               rel="noreferrer"
               className="text-accent-cyan font-bold flex items-center gap-2 hover:gap-4 transition-all w-fit"
@@ -473,7 +473,7 @@ function ProjectsSection() {
                     {project.desc}
                   </p>
                   <a 
-                    href="https://wa.me/8801878711347"
+                    href="https://wa.me/8801616478310"
                     target="_blank"
                     rel="noreferrer"
                     className="w-full py-3 rounded-xl border border-white/10 hover:bg-accent-cyan hover:text-navy-dark font-bold transition-all flex justify-center items-center gap-2"
@@ -518,11 +518,11 @@ function ContactSection() {
                 </div>
                 <div>
                   <p className="text-sm text-white/40 uppercase tracking-tighter">Email Me</p>
-                  <p className="text-lg font-medium">contactwebcraft@gmail.com</p>
+                  <p className="text-lg font-medium">shuvomdsuvo3333@gmail.com</p>
                 </div>
               </div>
               <a 
-                href="https://wa.me/8801878711347" 
+                href="https://wa.me/8801616478310" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="flex items-center gap-6 group"
@@ -532,7 +532,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <p className="text-sm text-white/40 uppercase tracking-tighter">WhatsApp Me</p>
-                  <p className="text-lg font-medium group-hover:text-accent-purple transition-colors">+880 1878-711347</p>
+                  <p className="text-lg font-medium group-hover:text-accent-purple transition-colors">+880 1616-478310</p>
                 </div>
               </a>
             </div>
